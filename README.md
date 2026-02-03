@@ -15,7 +15,7 @@
 - JavaScript
 
 ### 🔐 Security Domains
-- 🧾 Digital Forensics (Disk, Memory, Steganography)
+- 🧾 Digital Forensics (Steganography)
 - 🔑 Cryptography (RSA, Hashing, Encoding tricks)
 - 🌐 Web Exploitation
 - 🖧 Networking & OSINT
