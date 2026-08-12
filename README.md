@@ -18,8 +18,7 @@
 
 ### 💻 Languages
 - Python
-- C
-- JavaScript
+
 
 ### 🔐 Security Domains
 - 🧾 Digital Forensics (Steganography)
