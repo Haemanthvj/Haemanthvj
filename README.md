@@ -8,8 +8,7 @@
 
 ## About
 
-I am a BTech Cybersecurity student (class of 2027) who came to security through Capture the Flag competitions. My main areas are web exploitation, digital forensics and cryptography, and I am working towards a career in red teaming.
-
+BTech Cybersecurity student (class of 2027) 
 I publish writeups of the challenges and machines I solve on my [portfolio](https://haems10.xyz).
 
 ## Skills
@@ -18,8 +17,7 @@ I publish writeups of the challenges and machines I solve on my [portfolio](http
 | --- | --- |
 | **Languages** | Python |
 | **Web Exploitation** | SQL injection, CSRF, SSRF, LFI |
-| **Digital Forensics** | Steganography, memory analysis |
-| **Cryptography** | RSA, hashing, encoding schemes |
+| **Digital Forensics** | Steganography|
 | **Networking and OSINT** | Network scanning, traffic analysis, open-source research |
 
 ## Tools
@@ -29,7 +27,7 @@ I publish writeups of the challenges and machines I solve on my [portfolio](http
 | **Web testing** | Burp Suite |
 | **Network analysis** | Nmap, Wireshark |
 | **Reverse engineering** | Ghidra |
-| **Memory forensics** | Volatility |
+| ** forensics** | Autopsy|
 | **Exploitation** | Metasploit |
 
 ## Writeups
